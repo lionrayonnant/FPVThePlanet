@@ -24,15 +24,33 @@ The game is free and stays free. Nothing in it is paywalled, counted, or
 remembered about you. If it gave you something, the terminal footer carries
 three marks — Cake Wallet, Bitcoin, Monero — and the same addresses are here:
 
-| | |
-|---|---|
-| **One line, any coin** | `fpvtp@cake.cash` |
-| **Monero** | `42RnnFdtNasaiUQGEASPGRXjHcr2pDocwXCwGUAhwyp7KbAhbKwCHrEfeYMkUMpo7gQdEABWy9LoRd4iEUFMq2SXKdHPqKt` |
-| **Bitcoin** · silent payment | `sp1qq2tuvemuzgu6hudsu7jf2h90gl6xemav67s3x3f34l76qtfl6dzgcq43r30lvckcz4qat2x8ju5a36sdqr2r3fe72cqpudvlqh797agdkcvkvkl4` |
-| **Bitcoin** | `bc1qmwm3rcvzkwaft40yrtynym3yww20t2atfr45yg` |
+<p align="center">
+  <img src="docs/brand/mark-cake.svg" width="22" alt=""><br>
+  <b>Cake Wallet</b> · one line, any coin<br>
+  <code>fpvtp@cake.cash</code>
+</p>
+
+<p align="center">
+  <img src="docs/brand/mark-monero.svg" width="22" alt=""><br>
+  <b>Monero</b> · private by construction<br>
+  <code>42RnnFdtNasaiUQGEASPGRXjHcr2pDocwXCwGUAhwyp7KbAhbKwCHrEfeYMkUMpo7gQdEABWy9LoRd4iEUFMq2SXKdHPqKt</code>
+</p>
+
+<p align="center">
+  <img src="docs/brand/mark-bitcoin.svg" width="22" alt=""><br>
+  <b>Bitcoin</b> · silent payment, every tip lands somewhere new<br>
+  <code>sp1qq2tuvemuzgu6hudsu7jf2h90gl6xemav67s3x3f34l76qtfl6dzgcq43r30lvckcz4qat2x8ju5a36sdqr2r3fe72cqpudvlqh797agdkcvkvkl4</code>
+  <br><br>
+  <b>Bitcoin</b> · for wallets that do not know silent payments yet<br>
+  <code>bc1qmwm3rcvzkwaft40yrtynym3yww20t2atfr45yg</code>
+</p>
 
 Crypto only, and not out of enthusiasm: every card rail verifies the identity of
 whoever receives the money, and this project is published under a pseudonym.
+
+The three marks above are the footer's own, exported from `sim/src/pixel-icons.js`
+by `sim/tools/export-support-marks.mjs` — twelve pixels a side, like everything
+else the terminal draws.
 
 These addresses live in `sim/tools/support-model.mjs`, and
 `sim/tools/support-selftest.mjs` re-verifies every one of them by checksum on

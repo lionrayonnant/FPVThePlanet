@@ -29,8 +29,15 @@ conservés parce qu'ils sont la trace de la décision, pas un lien.
 - **README : en-tête de présentation et soutien remonté en haut.** Bannière,
   badges (release, CI, licence, Discussions) et liens de navigation dans un
   bloc centré ; la section « Support » et ses adresses crypto passent juste
-  sous l'en-tête au lieu d'être en bas de page. Les commandes sont regroupées
-  dans un tableau.
+  sous l'en-tête au lieu d'être en bas de page, les adresses présentées sous
+  les trois marques du pied de page du terminal (Cake Wallet, Monero, Bitcoin)
+  plutôt qu'en tableau. Les commandes sont regroupées dans un tableau.
+
+### Ajouté
+
+- `sim/tools/export-support-marks.mjs` : exporte les trois marques de pourboire
+  de `src/pixel-icons.js` en SVG autonomes (`docs/brand/mark-*.svg`) pour le
+  README, avec un mode `--check` contre la dérive.
 
 ## [1.1.0] - 2026-09-13
 
